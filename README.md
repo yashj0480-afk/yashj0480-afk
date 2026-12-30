@@ -11,8 +11,8 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📂 My Projects
-- 🔐 Python Password Generator
-- 🧠 Python Quiz Application
+- 🔐 [Python Password Generator](https://github.com/yashj0480-afk/Python-Password-Generator)
+- 🧠 [Python Quiz Application](https://github.com/yashj0480-afk/Python-Quiz-Application)
 
 ## 🌱 Currently Learning
 - Python Programming
