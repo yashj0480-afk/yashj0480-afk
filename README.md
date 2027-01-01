@@ -12,8 +12,11 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 📂 My Projects
-- 🔐 [Python Password Generator](https://github.com/yashj0480-afk/Python-Password-Generator)
-- 🧠 [Python Quiz Application](https://github.com/yashj0480-afk/Python-Quiz-Application)
+### 🔐 [Python Password Generator](https://github.com/yashj0480-afk/Python-Password-Generator)
+A random password generator with customizable password length and optional symbols.
+### 🧠 [Python Quiz Application](https://github.com/yashj0480-afk/Python-Quiz-Application)
+An interactive quiz with randomized questions, multiple-choice answers, score calculation and answer explanations.
+
 
 ## 🌱 Currently Learning
 - Python Programming
